@@ -4,685 +4,176 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Case Study - Landing Page bán sản phẩm Nano D1, dự án WordPress của Vũ Duy Mạnh Tuấn.">
-<title>Landing Page Case Study | Vu Duy Manh Tuan</title>
-
+<title>Case Study | Landing Page Nano D1</title>
 <style>
-:root {
-    --bg: #080e1b;
-    --card: #111c30;
-    --border: rgba(96,165,250,.2);
-    --blue: #38bdf8;
-    --text: #eaf2ff;
-    --muted: #a6b4c9;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
+* { box-sizing: border-box; }
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.75;
+    background: #060911;
+    color: #fff;
+    line-height: 1.7;
 }
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
 .container {
-    width: min(1050px, 90%);
+    width: min(900px, 90%);
     margin: auto;
 }
-
 header {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    background: rgba(8,14,27,.94);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border);
+    padding: 65px 0;
+    background: linear-gradient(135deg,#0d1b3a,#123d70);
+    border-bottom: 1px solid #2563eb;
 }
-
-.nav {
-    min-height: 68px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-}
-
-.logo {
-    font-weight: bold;
-    color: var(--blue);
-}
-
-.nav-links {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-    font-size: 13px;
-}
-
-.nav-links a:hover {
-    color: var(--blue);
-}
-
-.hero {
-    padding: 90px 0 65px;
-    background:
-        radial-gradient(ellipse at top right,
-        rgba(37,99,235,.25), transparent 60%);
-}
-
-.label {
-    color: var(--blue);
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-h1 {
-    font-size: clamp(32px, 5vw, 55px);
-    line-height: 1.2;
-    margin: 18px 0;
-}
-
-.hero p {
-    color: var(--muted);
-    max-width: 720px;
-}
-
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 24px 0;
-}
-
 .tag {
-    background: rgba(56,189,248,.1);
-    color: var(--blue);
-    border: 1px solid var(--border);
-    padding: 6px 13px;
-    border-radius: 20px;
-    font-size: 12px;
+    color: #60a5fa;
+    font-weight: bold;
 }
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 28px;
+h1 { font-size: clamp(30px,5vw,46px); line-height: 1.2; }
+h2 { color: #60a5fa; margin-top: 45px; }
+p, li { color: #cbd5e1; }
+section {
+    padding: 25px 0;
+    border-bottom: 1px solid #263449;
 }
-
+.card {
+    background: #0d1322;
+    padding: 22px;
+    border: 1px solid #263449;
+    border-radius: 12px;
+    margin: 15px 0;
+}
 .btn {
+    display: inline-block;
     padding: 11px 20px;
     border-radius: 8px;
-    border: 1px solid var(--blue);
-    font-weight: bold;
-    font-size: 14px;
-    display: inline-block;
-    transition: .25s;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    margin: 8px 8px 8px 0;
 }
-
-.btn.primary {
-    background: var(--blue);
-    color: #07111f;
-}
-
-.btn:hover {
-    transform: translateY(-3px);
-    opacity: .85;
-}
-
-section {
-    padding: 65px 0;
-    scroll-margin-top: 75px;
-}
-
-.section-title {
-    font-size: 27px;
-    margin-bottom: 10px;
-}
-
-.section-title span {
-    color: var(--blue);
-}
-
-.subtitle {
-    color: var(--muted);
-    margin-bottom: 30px;
-}
-
-.card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 27px;
-    margin-bottom: 20px;
-}
-
-.card h3 {
-    color: var(--blue);
-    margin-bottom: 12px;
-    font-size: 19px;
-}
-
-.card p {
-    color: var(--muted);
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-}
-
-ul {
-    padding-left: 22px;
-    color: var(--muted);
-}
-
-li {
-    margin-bottom: 8px;
-}
-
-.meta {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-}
-
-.meta-item {
-    background: #0c1728;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 16px;
-}
-
-.meta-item small {
-    display: block;
-    color: var(--muted);
-}
-
-.meta-item strong {
-    color: var(--text);
-}
-
-.process {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 12px;
-}
-
-.step {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 17px 12px;
-}
-
-.step b {
-    color: var(--blue);
-    display: block;
-    font-size: 21px;
-}
-
-.step span {
-    font-size: 13px;
-}
-
-.notice {
-    border-left: 3px solid var(--blue);
-    background: rgba(56,189,248,.07);
-    padding: 16px 20px;
-    color: var(--muted);
-    border-radius: 5px;
-}
-
-.result {
-    color: #86efac;
-    font-weight: bold;
-}
-
 footer {
-    padding: 35px 0;
-    text-align: center;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 13px;
-}
-
-.back-top {
-    position: fixed;
-    bottom: 22px;
-    right: 22px;
-    background: var(--blue);
-    color: #07111f;
-    padding: 10px 15px;
-    border-radius: 50%;
-    font-weight: bold;
-}
-
-@media(max-width: 700px) {
-    .nav {
-        padding: 13px 0;
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .nav-links {
-        gap: 12px;
-    }
-
-    .grid, .meta {
-        grid-template-columns: 1fr;
-    }
-
-    .process {
-        grid-template-columns: 1fr;
-    }
-
-    .hero {
-        padding-top: 60px;
-    }
-
-    .card {
-        padding: 20px;
-    }
+    padding: 30px 0;
+    color: #94a3b8;
 }
 </style>
 </head>
-
 <body>
 
 <header>
-    <div class="container nav">
-        <a href="../index.html" class="logo">VDMT.PORTFOLIO</a>
-
-        <nav class="nav-links">
-            <a href="#overview">Overview</a>
-            <a href="#objectives">Objectives</a>
-            <a href="#role">My Role</a>
-            <a href="#process">Process</a>
-            <a href="#results">Results</a>
-        </nav>
-    </div>
+<div class="container">
+<p class="tag">PROJECT CASE STUDY / 01</p>
+<h1>Landing Page Bán Sản Phẩm Nano D1</h1>
+<p>Product Landing Page Development</p>
+<p>
+Dự án xây dựng trang giới thiệu và bán dung dịch
+đánh bóng kính Nano D1, tập trung vào trải nghiệm
+người dùng và hỗ trợ quy trình đặt hàng.
+</p>
+<a class="btn" href="../index.html">← Back to Portfolio</a>
+</div>
 </header>
 
-<main>
+<main class="container">
 
-<!-- HERO -->
-<div class="hero">
-    <div class="container">
-        <div class="label">PROJECT CASE STUDY / 01</div>
-
-        <h1>Landing Page<br>
-        <span style="color:#38bdf8">Bán Sản Phẩm</span></h1>
-
-        <p>
-            Dự án xây dựng Landing Page giới thiệu sản phẩm
-            dung dịch đánh bóng kính ô tô Nano D1 bằng WordPress,
-            tập trung vào trình bày sản phẩm, giá bán, ưu đãi
-            và hỗ trợ khách hàng đặt hàng.
-        </p>
-
-        <div class="tags">
-            <span class="tag">WordPress</span>
-            <span class="tag">Website Development</span>
-            <span class="tag">Individual Project</span>
-            <span class="tag">Project Implementation</span>
-        </div>
-
-        <div class="buttons">
-            <a class="btn primary"
-               href="https://www.taphoaxe.store/nano-d1"
-               target="_blank" rel="noopener">
-                View Live Website ↗
-            </a>
-
-            <a class="btn" href="../index.html#projects">
-                ← Back to Portfolio
-            </a>
-        </div>
-    </div>
-</div>
-
-<!-- OVERVIEW -->
-<section id="overview">
-<div class="container">
-
-    <h2 class="section-title">
-        01. Project <span>Overview</span>
-    </h2>
-
-    <p class="subtitle">
-        Tổng quan dự án / Project Information
-    </p>
-
-    <div class="card">
-        <p>
-            Đây là dự án cá nhân được thực hiện bằng nền tảng
-            WordPress và tùy chỉnh giao diện theo mục tiêu giới thiệu
-            và bán sản phẩm trực tuyến.
-        </p>
-        <br>
-        <p>
-            The project focuses on building a product landing page
-            using WordPress with a customized interface for
-            online product presentation and sales support.
-        </p>
-    </div>
-
-    <div class="meta">
-        <div class="meta-item">
-            <small>Project Type</small>
-            <strong>Dự án cá nhân / Individual Project</strong>
-        </div>
-
-        <div class="meta-item">
-            <small>Platform</small>
-            <strong>WordPress</strong>
-        </div>
-
-        <div class="meta-item">
-            <small>My Role</small>
-            <strong>Website Implementation</strong>
-        </div>
-
-        <div class="meta-item">
-            <small>Project Timeline</small>
-            <strong>Chưa cập nhật / Not specified</strong>
-        </div>
-
-        <div class="meta-item">
-            <small>Product</small>
-            <strong>Nano D1 Glass Polishing Liquid</strong>
-        </div>
-
-        <div class="meta-item">
-            <small>Live Status</small>
-            <strong class="result">Website deployed</strong>
-        </div>
-    </div>
-
-</div>
-</section>
-
-<!-- OBJECTIVES -->
-<section id="objectives">
-<div class="container">
-
-    <h2 class="section-title">
-        02. Project <span>Objectives</span>
-    </h2>
-
-    <p class="subtitle">
-        Mục tiêu dự án / Project Goals
-    </p>
-
-    <div class="grid">
-        <div class="card">
-            <h3>01. Product Presentation</h3>
-            <p>
-                Xây dựng trang giới thiệu sản phẩm với hình ảnh,
-                thông tin và các đặc điểm nổi bật.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>02. Pricing & Promotion</h3>
-            <p>
-                Hiển thị giá bán, giá khuyến mãi và thông tin
-                ưu đãi để khách hàng dễ theo dõi.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>03. Customer Interaction</h3>
-            <p>
-                Bổ sung các phương thức liên hệ nhằm hỗ trợ
-                khách hàng tìm hiểu sản phẩm.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>04. Order Support</h3>
-            <p>
-                Xây dựng các thành phần hỗ trợ khách hàng
-                thực hiện thao tác đặt hàng.
-            </p>
-        </div>
-    </div>
-
-</div>
-</section>
-
-<!-- ROLE -->
-<section id="role">
-<div class="container">
-
-    <h2 class="section-title">
-        03. My Role & <span>Responsibilities</span>
-    </h2>
-
-    <p class="subtitle">
-        Vai trò và trách nhiệm cá nhân
-    </p>
-
-    <div class="card">
-        <h3>Individual Project Execution</h3>
-
-        <ul>
-            <li>Phân tích mục tiêu và nội dung cần có của Landing Page.</li>
-            <li>Xác định bố cục và các thành phần giao diện.</li>
-            <li>Sử dụng WordPress để xây dựng và tùy chỉnh giao diện.</li>
-            <li>Triển khai các khu vực giới thiệu sản phẩm và ưu đãi.</li>
-            <li>Thực hiện các thành phần hỗ trợ liên hệ và đặt hàng.</li>
-            <li>Kiểm tra giao diện và các chức năng sau khi triển khai.</li>
-        </ul>
-    </div>
-
-    <div class="notice">
-        <strong>My contribution:</strong>
-        Tôi trực tiếp thực hiện dự án cá nhân và chịu trách nhiệm
-        trong các công việc xây dựng, tùy chỉnh và hoàn thiện website.
-        <br><br>
-        I independently carried out the website implementation
-        and customization activities.
-    </div>
-
-</div>
-</section>
-
-<!-- PROCESS -->
-<section id="process">
-<div class="container">
-
-    <h2 class="section-title">
-        04. Implementation <span>Process</span>
-    </h2>
-
-    <p class="subtitle">
-        Quy trình triển khai dự án
-    </p>
-
-    <div class="process">
-        <div class="step">
-            <b>01</b>
-            <span>Planning<br>Lập kế hoạch</span>
-        </div>
-
-        <div class="step">
-            <b>02</b>
-            <span>Design<br>Bố cục giao diện</span>
-        </div>
-
-        <div class="step">
-            <b>03</b>
-            <span>Development<br>Xây dựng website</span>
-        </div>
-
-        <div class="step">
-            <b>04</b>
-            <span>Testing<br>Kiểm thử</span>
-        </div>
-
-        <div class="step">
-            <b>05</b>
-            <span>Deployment<br>Triển khai</span>
-        </div>
-    </div>
-
-    <div class="card" style="margin-top:22px">
-        <h3>Project Management Approach</h3>
-
-        <ul>
-            <li>Xác định các đầu việc cần hoàn thành.</li>
-            <li>Sắp xếp công việc theo thứ tự ưu tiên.</li>
-            <li>Theo dõi quá trình thực hiện từng hạng mục.</li>
-            <li>Kiểm tra và điều chỉnh khi phát hiện vấn đề.</li>
-            <li>Đánh giá website sau khi đưa vào hoạt động.</li>
-        </ul>
-
-        <p style="margin-top:15px">
-            Đây là quy trình mô tả cách tổ chức triển khai dự án;
-            bạn cần điều chỉnh nếu có bước thực tế khác với quy trình này.
-        </p>
-    </div>
-
-</div>
-</section>
-
-<!-- TESTING -->
-<section id="testing">
-<div class="container">
-
-    <h2 class="section-title">
-        05. Testing & <span>Evaluation</span>
-    </h2>
-
-    <p class="subtitle">
-        Kiểm thử và đánh giá
-    </p>
-
-    <div class="card">
-        <h3>Testing Checklist</h3>
-
-        <ul>
-            <li>Kiểm tra khả năng hiển thị nội dung sản phẩm.</li>
-            <li>Kiểm tra thông tin giá bán và ưu đãi.</li>
-            <li>Kiểm tra các nút liên hệ và điều hướng.</li>
-            <li>Kiểm tra biểu mẫu đặt hàng.</li>
-            <li>Kiểm tra giao diện trên máy tính và điện thoại.</li>
-        </ul>
-
-        <p style="margin-top:15px">
-            Các hạng mục trên là checklist đề xuất để bạn thực hiện
-            và ghi nhận kết quả kiểm thử thực tế.
-        </p>
-    </div>
-
-</div>
-</section>
-
-<!-- RESULTS -->
-<section id="results">
-<div class="container">
-
-    <h2 class="section-title">
-        06. Project <span>Results</span>
-    </h2>
-
-    <p class="subtitle">
-        Kết quả thực hiện dự án
-    </p>
-
-    <div class="card">
-        <h3 class="result">Website successfully deployed</h3>
-
-        <p>
-            Website đã được triển khai và có thể truy cập trực tuyến.
-            Trang Landing Page trình bày sản phẩm, thông tin giá bán,
-            ưu đãi và các thành phần hỗ trợ khách hàng.
-        </p>
-
-        <br>
-
-        <p>
-            The website has been deployed online, providing
-            product information, pricing, promotional content
-            and customer interaction elements.
-        </p>
-
-        <div class="buttons">
-            <a class="btn primary"
-               href="https://www.taphoaxe.store/nano-d1"
-               target="_blank" rel="noopener">
-                Visit Project ↗
-            </a>
-        </div>
-    </div>
-
-    <div class="card">
-        <h3>Lessons Learned</h3>
-
-        <ul>
-            <li>Nâng cao kỹ năng sử dụng và tùy chỉnh WordPress.</li>
-            <li>Hiểu rõ hơn quy trình triển khai một website thực tế.</li>
-            <li>Rèn luyện khả năng tổ chức và theo dõi công việc.</li>
-            <li>Cải thiện kỹ năng kiểm tra và hoàn thiện sản phẩm.</li>
-        </ul>
-    </div>
-
-</div>
-</section>
-
-<!-- CONTACT -->
 <section>
-<div class="container">
-    <div class="card" style="text-align:center">
-        <h2>Thank You For Viewing My Project</h2>
-        <p style="margin:15px 0">
-            Cảm ơn nhà tuyển dụng đã dành thời gian tìm hiểu dự án.
-        </p>
-
-        <a class="btn primary" href="../index.html#contact">
-            Contact Me
-        </a>
-
-        <a class="btn" href="../index.html#projects">
-            Back to Portfolio
-        </a>
-    </div>
+<h2>01. Project Overview – Tổng quan dự án</h2>
+<div class="card">
+<p><b>Tên dự án:</b> Landing Page Nano D1</p>
+<p><b>Loại dự án:</b> Website bán sản phẩm</p>
+<p><b>Hình thức:</b> Dự án cá nhân</p>
+<p><b>Nền tảng:</b> WordPress</p>
+<p><b>Vai trò:</b> Thiết kế và triển khai website</p>
+<p><b>Thời gian:</b> Bổ sung thời gian thực hiện</p>
 </div>
+</section>
+
+<section>
+<h2>02. Project Objectives – Mục tiêu</h2>
+<ul>
+<li>Giới thiệu thông tin và lợi ích sản phẩm Nano D1.</li>
+<li>Trình bày giá bán và chương trình khuyến mãi.</li>
+<li>Thiết kế giao diện dễ sử dụng.</li>
+<li>Hỗ trợ khách hàng liên hệ và đặt hàng.</li>
+<li>Xây dựng trải nghiệm mua hàng thuận tiện.</li>
+</ul>
+</section>
+
+<section>
+<h2>03. My Role – Vai trò và trách nhiệm</h2>
+<ul>
+<li>Phân tích yêu cầu và xác định mục tiêu website.</li>
+<li>Lên kế hoạch triển khai các hạng mục công việc.</li>
+<li>Thiết kế và tùy chỉnh giao diện website.</li>
+<li>Xây dựng nội dung giới thiệu sản phẩm.</li>
+<li>Kiểm tra các chức năng và trải nghiệm người dùng.</li>
+<li>Theo dõi và điều chỉnh các thành phần website.</li>
+</ul>
+</section>
+
+<section>
+<h2>04. Planning & Process – Kế hoạch và quy trình</h2>
+<div class="card">
+<b>Giai đoạn 1: Phân tích yêu cầu</b>
+<p>Xác định đối tượng khách hàng, mục tiêu và nội dung cần có.</p>
+</div>
+<div class="card">
+<b>Giai đoạn 2: Thiết kế giao diện</b>
+<p>Xây dựng bố cục trang, hình ảnh sản phẩm và các khu vực thông tin.</p>
+</div>
+<div class="card">
+<b>Giai đoạn 3: Phát triển website</b>
+<p>Sử dụng WordPress và tùy chỉnh giao diện theo yêu cầu dự án.</p>
+</div>
+<div class="card">
+<b>Giai đoạn 4: Kiểm thử</b>
+<p>Kiểm tra hiển thị, liên kết, biểu mẫu và các chức năng thực tế.</p>
+</div>
+</section>
+
+<section>
+<h2>05. Features – Chức năng</h2>
+<ul>
+<li>Giới thiệu sản phẩm và thông tin chi tiết.</li>
+<li>Hiển thị giá bán và khuyến mãi.</li>
+<li>Hiển thị đánh giá khách hàng.</li>
+<li>Nút liên hệ và hỗ trợ đặt hàng.</li>
+<li>Biểu mẫu đặt hàng.</li>
+<li>Các chức năng thanh toán và quản lý đơn hàng (chỉ giữ lại nếu đã triển khai và kiểm thử thực tế).</li>
+</ul>
+</section>
+
+<section>
+<h2>06. Testing & Results – Kiểm thử và kết quả</h2>
+<ul>
+<li>Kiểm tra giao diện trên trình duyệt.</li>
+<li>Kiểm tra bố cục và khả năng hiển thị.</li>
+<li>Kiểm tra liên kết và các nút chức năng.</li>
+<li>Đánh giá trải nghiệm sử dụng website.</li>
+</ul>
+<p>
+Kết quả: Đã xây dựng và đưa website vào hoạt động.
+Bổ sung kết quả kiểm thử và số liệu thực tế nếu có.
+</p>
+</section>
+
+<section>
+<h2>07. Challenges & Lessons Learned</h2>
+<p><b>Thách thức:</b> Bổ sung những vấn đề thực tế bạn gặp trong quá trình thực hiện.</p>
+<p><b>Bài học:</b> Nâng cao kỹ năng lập kế hoạch, thiết kế giao diện, triển khai website và kiểm thử chức năng.</p>
+</section>
+
+<section>
+<h2>08. Project Links – Liên kết dự án</h2>
+<a class="btn" href="https://www.taphoaxe.store/nano-d1" target="_blank">View Product Website</a>
+<a class="btn" href="https://quytchua.github.io/VuDuyManhTuan.website/" >My Portfolio</a>
 </section>
 
 </main>
 
 <footer>
-    © 2026 Vu Duy Manh Tuan | Project Case Study
+<div class="container">
+<p>© 2026 Vu Duy Manh Tuan | Project Portfolio</p>
+</div>
 </footer>
-
-<a href="#" class="back-top" aria-label="Back to top">↑</a>
-
-<script>
-document.querySelectorAll('.nav-links a').forEach(link => {
-    link.addEventListener('click', function() {
-        document.querySelectorAll('.nav-links a')
-            .forEach(item => item.style.color = '');
-
-        this.style.color = '#38bdf8';
-    });
-});
-</script>
 
 </body>
 </html>
