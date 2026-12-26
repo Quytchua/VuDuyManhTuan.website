@@ -4,8 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Case Study | THOITIET247</title>
+<title>Dự án THOITIET247 | Hồ sơ năng lực</title>
 
 <style>
 * {
@@ -14,14 +13,12 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
     font-family: Arial, sans-serif;
     background: #060911;
-    color: #ffffff;
+    color: #fff;
     line-height: 1.7;
 }
 
@@ -30,15 +27,11 @@ body {
     margin: auto;
 }
 
-/* HEADER */
+/* PHẦN ĐẦU TRANG */
 
 header {
     padding: 65px 0;
-    background: linear-gradient(
-        135deg,
-        #0d1b3a,
-        #123d70
-    );
+    background: linear-gradient(135deg, #0d1b3a, #123d70);
     border-bottom: 1px solid #2563eb;
 }
 
@@ -81,11 +74,9 @@ h1 {
     transform: translateY(-2px);
 }
 
-/* MAIN CONTENT */
+/* NỘI DUNG CHÍNH */
 
-section {
-    padding: 35px 0;
-}
+section { padding: 35px 0; }
 
 h2 {
     color: #60a5fa;
@@ -111,18 +102,14 @@ p {
     margin-bottom: 20px;
 }
 
-.info p {
-    margin: 10px 0;
-}
+.info p { margin: 10px 0; }
 
 ul, ol {
     padding-left: 25px;
     color: #cbd5e1;
 }
 
-li {
-    margin-bottom: 10px;
-}
+li { margin-bottom: 10px; }
 
 .grid {
     display: grid;
@@ -141,22 +128,32 @@ li {
     font-size: 14px;
 }
 
-/* SCREENSHOT AREA */
+/* HÌNH ẢNH MINH CHỨNG */
 
-.screenshot {
-    min-height: 180px;
-    background: #111827;
-    border: 1px dashed #475569;
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 25px;
-    color: #94a3b8;
+.project-image {
+    background: #101827;
+    border: 1px solid #26354d;
+    border-radius: 12px;
+    padding: 15px;
+    overflow: hidden;
 }
 
-/* FOOTER */
+.project-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.project-image figcaption {
+    color: #94a3b8;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* CHÂN TRANG */
 
 footer {
     text-align: center;
@@ -165,6 +162,8 @@ footer {
     color: #94a3b8;
     margin-top: 30px;
 }
+
+footer p { color: #94a3b8; }
 
 .back-top {
     position: fixed;
@@ -180,36 +179,26 @@ footer {
 }
 
 @media (max-width: 650px) {
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    header {
-        padding: 45px 0;
-    }
-
-    .card {
-        padding: 18px;
-    }
+    .grid { grid-template-columns: 1fr; }
+    header { padding: 45px 0; }
+    .card { padding: 18px; }
+    h2 { font-size: 20px; }
 }
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
+<!-- PHẦN GIỚI THIỆU -->
 
 <header>
     <div class="container">
-
-        <div class="tag">
-            PROJECT CASE STUDY / 02
-        </div>
+        <div class="tag">DỰ ÁN TIÊU BIỂU / 02</div>
 
         <h1>THOITIET247 – Website Thời Tiết</h1>
 
         <p class="subtitle">
-            Weather Information Website
+            Website tra cứu và theo dõi thông tin thời tiết
         </p>
 
         <p class="intro">
@@ -219,414 +208,278 @@ footer {
         </p>
 
         <a href="../index.html" class="btn">
-            ← Back to Portfolio
+            ← Quay lại Portfolio
         </a>
-
     </div>
 </header>
 
-
 <main class="container">
 
-    <!-- 01 OVERVIEW -->
+    <!-- 01 TỔNG QUAN -->
 
     <section>
-        <h2>01. Project Overview – Tổng quan dự án</h2>
+        <h2>01. Tổng quan dự án</h2>
 
         <div class="card info">
-
-            <p><strong>Tên dự án:</strong>
-                THOITIET247</p>
-
-            <p><strong>Loại dự án:</strong>
-                Website thông tin thời tiết</p>
-
-            <p><strong>Hình thức:</strong>
-                Dự án cộng tác</p>
-
-            <p><strong>Nền tảng:</strong>
-                Website</p>
-
-            <p><strong>Công nghệ:</strong>
-                HTML, CSS, JavaScript</p>
-
-            <p><strong>Vai trò:</strong>
-                Thành viên hỗ trợ phát triển website</p>
-
-            <p><strong>Người hướng dẫn:</strong>
-                Người anh hướng dẫn và phân công công việc</p>
-
+            <p><strong>Tên dự án:</strong> THOITIET247</p>
+            <p><strong>Loại dự án:</strong> Website thông tin thời tiết</p>
+            <p><strong>Hình thức:</strong> Dự án cộng tác</p>
+            <p><strong>Nền tảng:</strong> Website</p>
+            <p><strong>Công nghệ:</strong> HTML, CSS, JavaScript</p>
+            <p><strong>Vai trò:</strong> Thành viên hỗ trợ phát triển website</p>
+            <p><strong>Người hướng dẫn:</strong> Người anh hướng dẫn và phân công công việc</p>
         </div>
     </section>
 
-
-    <!-- 02 PROJECT OBJECTIVES -->
+    <!-- 02 MỤC TIÊU -->
 
     <section>
-        <h2>02. Project Objectives – Mục tiêu dự án</h2>
+        <h2>02. Mục tiêu dự án</h2>
 
         <div class="card">
-
             <p>
-                Xây dựng giao diện website thời tiết trực quan,
-                dễ sử dụng và hỗ trợ người dùng tiếp cận
-                thông tin thời tiết.
+                Dự án hướng đến việc xây dựng một website thời tiết
+                có giao diện trực quan, dễ sử dụng và hỗ trợ người
+                dùng tiếp cận thông tin thời tiết một cách thuận tiện.
             </p>
 
-            <p>
-                <strong>Project objectives:</strong>
-            </p>
-
+            <h3>Mục tiêu chính</h3>
             <ul>
-                <li>
-                    Present weather information clearly.
-                </li>
-
-                <li>
-                    Provide an intuitive user interface.
-                </li>
-
-                <li>
-                    Improve the overall user experience.
-                </li>
-
-                <li>
-                    Organize weather information in an accessible way.
-                </li>
+                <li>Trình bày thông tin thời tiết rõ ràng và dễ theo dõi.</li>
+                <li>Xây dựng giao diện thân thiện với người sử dụng.</li>
+                <li>Sắp xếp các khu vực thông tin khoa học, hợp lý.</li>
+                <li>Cải thiện trải nghiệm sử dụng trên website.</li>
             </ul>
-
         </div>
     </section>
 
-
-    <!-- 03 RESPONSIBILITIES -->
+    <!-- 03 VAI TRÒ VÀ CÔNG VIỆC -->
 
     <section>
-        <h2>03. My Responsibilities – Vai trò và công việc</h2>
+        <h2>03. Vai trò và công việc được phân công</h2>
 
         <div class="card">
-
             <h3>Những công việc tôi trực tiếp tham gia</h3>
 
             <ul>
-                <li>
-                    Tham gia thiết kế giao diện website.
-                </li>
-
-                <li>
-                    Viết HTML để xây dựng cấu trúc giao diện.
-                </li>
-
-                <li>
-                    Sử dụng CSS để định dạng và hoàn thiện giao diện.
-                </li>
-
-                <li>
-                    Kiểm thử giao diện website.
-                </li>
-
-                <li>
-                    Kiểm tra hiển thị các thành phần giao diện
-                    và điều chỉnh theo phân công.
-                </li>
+                <li>Tham gia thiết kế giao diện website.</li>
+                <li>Viết HTML để xây dựng cấu trúc giao diện.</li>
+                <li>Sử dụng CSS để định dạng và hoàn thiện giao diện.</li>
+                <li>Kiểm thử giao diện website.</li>
+                <li>Kiểm tra hiển thị các thành phần và điều chỉnh theo phân công.</li>
             </ul>
 
-            <h3 style="margin-top:25px;">
-                My Responsibilities
-            </h3>
+            <h3 style="margin-top:25px;">Phạm vi trách nhiệm</h3>
 
-            <ul>
-                <li>
-                    Participated in website interface design.
-                </li>
-
-                <li>
-                    Used HTML to build interface structures.
-                </li>
-
-                <li>
-                    Used CSS to style and improve the interface.
-                </li>
-
-                <li>
-                    Performed interface testing.
-                </li>
-
-                <li>
-                    Reviewed visual elements and made adjustments
-                    based on assigned tasks.
-                </li>
-            </ul>
-
+            <p>
+                Tôi tham gia thực hiện các công việc được giao
+                dưới sự hướng dẫn của người anh. Tôi không phụ trách
+                toàn bộ dự án mà tập trung vào những nhiệm vụ liên
+                quan đến giao diện và kiểm thử.
+            </p>
         </div>
     </section>
 
-
-    <!-- 04 WORKING PROCESS -->
+    <!-- 04 QUY TRÌNH LÀM VIỆC -->
 
     <section>
-        <h2>04. Working Process – Quy trình làm việc</h2>
+        <h2>04. Quy trình thực hiện công việc</h2>
 
         <div class="grid">
-
             <div class="card">
-                <h3>01. Requirement</h3>
+                <h3>01. Tiếp nhận yêu cầu</h3>
                 <p>
-                    Tiếp nhận yêu cầu và công việc
-                    được người hướng dẫn phân công.
+                    Tiếp nhận thông tin, tìm hiểu yêu cầu
+                    và công việc được người hướng dẫn phân công.
                 </p>
             </div>
 
             <div class="card">
-                <h3>02. Design</h3>
+                <h3>02. Thiết kế giao diện</h3>
                 <p>
-                    Tìm hiểu giao diện và tham gia
-                    thiết kế các thành phần website.
+                    Tìm hiểu bố cục website và tham gia
+                    thiết kế các thành phần giao diện.
                 </p>
             </div>
 
             <div class="card">
-                <h3>03. Development</h3>
+                <h3>03. Triển khai giao diện</h3>
                 <p>
-                    Sử dụng HTML và CSS để
-                    triển khai các phần giao diện.
+                    Sử dụng HTML và CSS để xây dựng,
+                    định dạng các thành phần giao diện.
                 </p>
             </div>
 
             <div class="card">
-                <h3>04. Testing</h3>
+                <h3>04. Kiểm thử và điều chỉnh</h3>
                 <p>
-                    Kiểm tra giao diện và điều chỉnh
-                    theo yêu cầu được hướng dẫn.
+                    Kiểm tra khả năng hiển thị, phát hiện
+                    lỗi giao diện và điều chỉnh theo hướng dẫn.
                 </p>
             </div>
-
         </div>
     </section>
 
-
-    <!-- 05 TECHNOLOGIES -->
+    <!-- 05 CÔNG NGHỆ -->
 
     <section>
-        <h2>05. Technologies – Công nghệ sử dụng</h2>
+        <h2>05. Công nghệ sử dụng</h2>
 
         <div class="card">
-
             <span class="tech">HTML</span>
             <span class="tech">CSS</span>
             <span class="tech">JavaScript</span>
 
             <p style="margin-top:20px;">
-                Các công nghệ trên được sử dụng trong
-                quá trình tham gia phát triển giao diện website.
+                Các công nghệ trên được sử dụng trong quá trình
+                tham gia xây dựng và hoàn thiện giao diện website.
             </p>
-
         </div>
     </section>
 
-
-    <!-- 06 COLLABORATION -->
-
-    <section>
-        <h2>06. Collaboration – Phối hợp công việc</h2>
-
-        <div class="card">
-
-            <p>
-                Trong dự án này, tôi tham gia với vai trò
-                thành viên hỗ trợ phát triển website.
-                Tôi được người anh có kinh nghiệm hướng dẫn,
-                giao nhiệm vụ và hỗ trợ trong quá trình thực hiện.
-            </p>
-
-            <p>
-                Qua đó, tôi có cơ hội làm quen với cách tiếp nhận
-                yêu cầu, thực hiện công việc theo phân công,
-                trao đổi khi gặp khó khăn và điều chỉnh sản phẩm
-                theo hướng dẫn.
-            </p>
-
-            <h3 style="margin-top:20px;">
-                Collaboration Experience
-            </h3>
-
-            <p>
-                I participated as a supporting team member
-                under the guidance of an experienced mentor.
-                I gained experience in receiving tasks,
-                implementing assigned work, communicating
-                about issues, and making improvements
-                based on feedback.
-            </p>
-
-        </div>
-    </section>
-
-
-    <!-- 07 RESULTS -->
+    <!-- 06 PHỐI HỢP -->
 
     <section>
-        <h2>07. Work Results – Kết quả công việc</h2>
+        <h2>06. Quá trình phối hợp công việc</h2>
 
         <div class="card">
+            <p>
+                Trong dự án THOITIET247, tôi tham gia với vai trò
+                thành viên hỗ trợ phát triển website. Tôi được
+                người anh có kinh nghiệm hướng dẫn, phân công
+                nhiệm vụ và hỗ trợ trong quá trình thực hiện.
+            </p>
+
+            <p>
+                Trong quá trình làm việc, tôi tiếp nhận nhiệm vụ,
+                thực hiện theo yêu cầu, trao đổi khi gặp khó khăn
+                và điều chỉnh sản phẩm dựa trên những góp ý
+                nhận được.
+            </p>
+
+            <h3 style="margin-top:20px;">Kỹ năng phối hợp được rèn luyện</h3>
 
             <ul>
-                <li>
-                    Hoàn thành các nhiệm vụ giao diện
-                    được phân công.
-                </li>
+                <li>Tiếp nhận và làm rõ yêu cầu công việc.</li>
+                <li>Thực hiện nhiệm vụ theo sự phân công.</li>
+                <li>Trao đổi khi phát sinh vấn đề trong quá trình thực hiện.</li>
+                <li>Tiếp nhận góp ý và điều chỉnh sản phẩm.</li>
+            </ul>
+        </div>
+    </section>
 
-                <li>
-                    Có thêm kinh nghiệm thực hành HTML/CSS
-                    trong dự án website.
-                </li>
+    <!-- 07 KẾT QUẢ -->
 
-                <li>
-                    Tiếp cận quy trình phối hợp và kiểm thử
-                    giao diện trong quá trình phát triển.
-                </li>
+    <section>
+        <h2>07. Kết quả thực hiện</h2>
+
+        <div class="card">
+            <ul>
+                <li>Tham gia hoàn thành các nhiệm vụ giao diện được phân công.</li>
+                <li>Có thêm kinh nghiệm thực hành HTML và CSS trong dự án website.</li>
+                <li>Tiếp cận quy trình kiểm thử và điều chỉnh giao diện.</li>
+                <li>Hiểu rõ hơn cách phối hợp công việc trong một dự án thực tế.</li>
             </ul>
 
             <p style="margin-top:20px;">
-                <strong>Work Results:</strong>
+                Qua dự án, tôi có cơ hội vận dụng kiến thức đã học
+                vào công việc thực tế và hiểu rõ hơn yêu cầu khi
+                tham gia phát triển một sản phẩm công nghệ.
             </p>
-
-            <ul>
-                <li>
-                    Completed assigned interface tasks.
-                </li>
-
-                <li>
-                    Gained practical HTML/CSS experience.
-                </li>
-
-                <li>
-                    Improved understanding of collaboration
-                    and interface testing.
-                </li>
-            </ul>
-
         </div>
     </section>
 
-
-    <!-- 08 LESSONS -->
+    <!-- 08 KINH NGHIỆM -->
 
     <section>
-        <h2>08. Lessons Learned – Kinh nghiệm tích lũy</h2>
+        <h2>08. Kinh nghiệm tích lũy</h2>
 
         <div class="card">
-
             <ul>
-                <li>
-                    Rèn luyện kỹ năng làm việc theo yêu cầu.
-                </li>
-
-                <li>
-                    Cải thiện khả năng thiết kế và triển khai
-                    giao diện website.
-                </li>
-
-                <li>
-                    Hiểu tầm quan trọng của kiểm thử giao diện.
-                </li>
-
-                <li>
-                    Rèn luyện kỹ năng giao tiếp và phối hợp
-                    với người hướng dẫn.
-                </li>
-
-                <li>
-                    Có thêm góc nhìn thực tế về quy trình
-                    phát triển một sản phẩm công nghệ.
-                </li>
+                <li>Rèn luyện kỹ năng làm việc theo yêu cầu được giao.</li>
+                <li>Cải thiện khả năng thiết kế và triển khai giao diện website.</li>
+                <li>Hiểu tầm quan trọng của việc kiểm thử giao diện.</li>
+                <li>Rèn luyện kỹ năng giao tiếp và phối hợp với người hướng dẫn.</li>
+                <li>Học cách tiếp nhận góp ý và cải thiện chất lượng công việc.</li>
+                <li>Có thêm góc nhìn thực tế về quy trình phát triển sản phẩm công nghệ.</li>
             </ul>
-
         </div>
     </section>
 
-
-    <!-- 09 PROJECT REFLECTION -->
+    <!-- 09 ĐÁNH GIÁ -->
 
     <section>
-        <h2>09. Project Reflection – Đánh giá sau dự án</h2>
+        <h2>09. Đánh giá sau dự án</h2>
 
         <div class="card">
-
             <p>
                 Dự án THOITIET247 giúp tôi có thêm trải nghiệm
                 tham gia một dự án website theo hình thức cộng tác.
-                Tôi hiểu rõ hơn cách tiếp nhận yêu cầu,
+                Qua đó, tôi hiểu rõ hơn cách tiếp nhận yêu cầu,
                 triển khai nhiệm vụ và phối hợp với người hướng dẫn.
             </p>
 
             <p>
-                Đây cũng là cơ hội để tôi rèn luyện tư duy
-                làm việc có kế hoạch, trách nhiệm với nhiệm vụ
-                được giao và khả năng thích nghi trong môi trường
-                làm việc nhóm.
+                Tôi nhận thấy rằng để hoàn thành tốt một công việc,
+                ngoài kiến thức chuyên môn còn cần có tinh thần
+                trách nhiệm, khả năng giao tiếp và sự chủ động
+                trong quá trình thực hiện.
             </p>
-
-            <h3 style="margin-top:20px;">
-                Personal Reflection
-            </h3>
 
             <p>
-                This project provided practical experience
-                in collaborative website development.
-                It helped me improve task execution,
-                communication, responsibility, and
-                understanding of teamwork.
+                Đây cũng là trải nghiệm giúp tôi chuẩn bị tốt hơn
+                cho định hướng phát triển nghề nghiệp trong lĩnh vực
+                công nghệ thông tin, đặc biệt là quản lý dự án.
             </p>
-
         </div>
     </section>
 
-
-    <!-- PROJECT SCREENSHOTS -->
+    <!-- 10 HÌNH ẢNH MINH CHỨNG -->
 
     <section>
-        <h2>10. Project Evidence – Hình ảnh dự án</h2>
+        <h2>10. Hình ảnh minh chứng dự án</h2>
 
-        <div class="screenshot">
+        <div class="card">
             <p>
-                Thêm ảnh chụp màn hình website THOITIET247
-                tại đây để minh chứng phần công việc bạn đã tham gia.
+                Hình ảnh giao diện thực tế của website THOITIET247,
+                minh chứng cho quá trình tham gia thiết kế và
+                kiểm thử giao diện của tôi.
             </p>
-        </div>
 
+            <figure class="project-image">
+                <img
+                    src="thoithiet247-home.png"
+                    alt="Ảnh chụp giao diện website THOITIET247"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Giao diện trang chủ website THOITIET247
+                </figcaption>
+            </figure>
+        </div>
     </section>
 
-
-    <!-- FOOTER -->
+    <!-- QUAY LẠI -->
 
     <section style="text-align:center;">
-
         <a href="../index.html" class="btn">
-            ← Back to Main Portfolio
+            ← Quay lại Portfolio chính
         </a>
-
     </section>
 
 </main>
 
-
 <footer>
-    <p>
-        © 2026 Vũ Duy Mạnh Tuấn | Project Portfolio
-    </p>
-
-    <p>
-        THOITIET247 – Collaborative Website Project
-    </p>
+    <p>© 2026 Vũ Duy Mạnh Tuấn | Portfolio</p>
+    <p>Dự án cộng tác: THOITIET247</p>
 </footer>
 
-
 <button class="back-top" id="backTop"
+        aria-label="Lên đầu trang"
         onclick="window.scrollTo({top:0, behavior:'smooth'})">
     ↑
 </button>
-
 
 <script>
 const backTop = document.getElementById("backTop");
